@@ -1,0 +1,161 @@
+Lead_ID,Source,Company_Size,Lead_Score,Estimated_Budget,Conversion_Days
+LD-0,,Medium,78.4,12000,46
+LD-1,,Medium,92.4,,37
+LD-2,Referral,Medium,58.9,,14
+LD-3,LinkedIn,Enterprise,75.7,80000,41
+LD-4,  Google Ads  ,Enterprise,99.2,25000,16
+LD-5,LinkedIn,,55.7,9500000.0,58
+LD-6,Referral,Small,42.0,250000,34
+LD-7,LinkedIn,Enterprise,36.8,250000,31
+LD-8,linkedin,Medium,75.7,,43
+LD-9,google ads,Enterprise,36.8,250000,13
+LD-10,LinkedIn,Small,59.4,5000,58
+LD-11,linkedin,Enterprise,71.6,250000,25
+LD-12,google ads,Medium,450.0,5000,16
+LD-13,,,71.4,250000,59
+LD-14,  Google Ads  ,Medium,68.3,,33
+LD-15,Referral,Small,84.2,,37
+LD-16,,,50.7,5000,47
+LD-17,  Google Ads  ,Enterprise,54.8,80000,57
+LD-18,,Enterprise,53.4,,19
+LD-19,Google Ads,Enterprise,77.5,80000,6
+LD-20,,,78.5,25000,56
+LD-21,linkedin,Medium,71.8,5000,43
+LD-22,google ads,,82.8,,57
+LD-23,,,47.3,12000,48
+LD-24,LinkedIn,Small,90.0,25000,58
+LD-25,  Google Ads  ,,87.8,80000,22
+LD-26,,Enterprise,76.0,,7
+LD-27,google ads,Medium,91.7,5000,11
+LD-28,linkedin,Medium,40.2,250000,47
+LD-29,Google Ads,Medium,57.1,12000,22
+LD-30,  Google Ads  ,Enterprise,54.0,80000,48
+LD-31,Referral,Enterprise,75.8,25000,42
+LD-32,google ads,Enterprise,49.2,5000,41
+LD-33,Referral,Enterprise,76.4,12000,37
+LD-34,google ads,Enterprise,85.6,5000,48
+LD-35,google ads,,75.4,,35
+LD-36,linkedin,Enterprise,69.3,250000,15
+LD-37,linkedin,Enterprise,50.2,25000,8
+LD-38,linkedin,Enterprise,52.3,5000,22
+LD-39,,Enterprise,83.7,80000,8
+LD-40,LinkedIn,Medium,76.7,,53
+LD-41,google ads,Enterprise,64.4,,38
+LD-42,  Google Ads  ,,58.7,25000,33
+LD-43,Referral,,34.6,,28
+LD-44,linkedin,,48.9,80000,26
+LD-45,,Small,93.7,5000,6
+LD-46,linkedin,Medium,45.8,25000,48
+LD-47,Referral,Enterprise,67.8,,10
+LD-48,Referral,Small,80.1,,46
+LD-49,google ads,Enterprise,46.2,80000,29
+LD-50,linkedin,Small,67.8,250000,59
+LD-51,Referral,Small,79.1,250000,25
+LD-52,LinkedIn,,65.2,,59
+LD-53,LinkedIn,,108.0,5000,20
+LD-54,linkedin,Small,40.0,25000,35
+LD-55,,,80.9,,18
+LD-56,Referral,Small,62.4,12000,43
+LD-57,google ads,Medium,76.6,25000,32
+LD-58,google ads,,71.6,250000,36
+LD-59,,,54.0,,32
+LD-60,google ads,,68.4,80000,55
+LD-61,Google Ads,Medium,37.1,12000,59
+LD-62,linkedin,Small,74.0,,53
+LD-63,google ads,Enterprise,69.5,5000,13
+LD-64,LinkedIn,,74.6,12000,49
+LD-65,Referral,Small,80.9,,26
+LD-66,  Google Ads  ,Medium,70.5,5000,36
+LD-67,,Enterprise,67.2,12000,9
+LD-68,  Google Ads  ,,51.8,5000,27
+LD-69,google ads,Medium,54.3,5000,9
+LD-70,  Google Ads  ,Medium,82.8,12000,46
+LD-71,  Google Ads  ,Enterprise,86.5,12000,57
+LD-72,Google Ads,Small,61.4,5000,36
+LD-73,LinkedIn,,65.7,250000,14
+LD-74,,,51.4,12000,43
+LD-75,LinkedIn,Small,82.6,,19
+LD-76,Google Ads,Small,75.0,25000,11
+LD-77,Google Ads,Small,94.1,80000,33
+LD-78,  Google Ads  ,Enterprise,51.8,5000,51
+LD-79,linkedin,Enterprise,59.3,5000,7
+LD-80,Referral,,68.5,80000,23
+LD-81,Referral,Enterprise,74.7,250000,14
+LD-82,  Google Ads  ,Medium,61.8,80000,32
+LD-83,Referral,,51.9,12000,33
+LD-84,Google Ads,Enterprise,78.2,80000,19
+LD-85,LinkedIn,Small,75.8,5000,39
+LD-86,Referral,Medium,51.3,80000,10
+LD-87,,Small,85.3,25000,16
+LD-88,  Google Ads  ,,82.6,,51
+LD-89,linkedin,Small,67.0,12000,42
+LD-90,  Google Ads  ,Enterprise,66.2,80000,17
+LD-91,google ads,Enterprise,73.3,5000,33
+LD-92,  Google Ads  ,,52.1,,23
+LD-93,Google Ads,Small,65.5,12000,7
+LD-94,LinkedIn,,32.7,5000,12
+LD-95,LinkedIn,Small,78.1,250000,12
+LD-96,,Medium,41.6,25000,59
+LD-97,Referral,Enterprise,87.6,250000,24
+LD-98,Google Ads,,60.0,25000,51
+LD-99,google ads,Medium,61.8,80000,8
+LD-100,Google Ads,Medium,55.6,12000,55
+LD-101,  Google Ads  ,,60.7,80000,25
+LD-102,Google Ads,,86.3,25000,7
+LD-103,Google Ads,Medium,27.7,25000,49
+LD-104,,Small,84.2,25000,12
+LD-105,google ads,Medium,70.1,,27
+LD-106,  Google Ads  ,,46.9,5000,20
+LD-107,linkedin,Medium,48.9,12000,17
+LD-108,,Small,90.1,80000,7
+LD-109,linkedin,Enterprise,50.8,80000,52
+LD-110,,Enterprise,47.7,250000,13
+LD-111,LinkedIn,Medium,82.1,25000,18
+LD-112,,Small,70.1,25000,17
+LD-113,Referral,Enterprise,50.9,25000,57
+LD-114,Google Ads,Medium,68.2,80000,11
+LD-115,LinkedIn,Medium,49.6,250000,19
+LD-116,google ads,Small,81.5,5000,11
+LD-117,linkedin,,80.9,,42
+LD-118,,Medium,73.0,12000,38
+LD-119,Google Ads,,70.4,5000,45
+LD-120,google ads,,91.4,80000,26
+LD-121,Referral,Enterprise,65.0,,28
+LD-122,google ads,,47.3,,53
+LD-123,Google Ads,Small,71.7,,41
+LD-124,Referral,Enterprise,96.3,25000,48
+LD-125,google ads,Enterprise,49.8,12000,5
+LD-126,Referral,Enterprise,59.6,80000,14
+LD-127,,Medium,71.2,80000,47
+LD-128,,Medium,64.2,,20
+LD-129,Google Ads,,50.3,80000,50
+LD-130,Google Ads,Enterprise,81.8,12000,12
+LD-131,Referral,Enterprise,99.8,12000,53
+LD-132,  Google Ads  ,Small,67.9,250000,29
+LD-133,LinkedIn,,51.4,250000,54
+LD-134,google ads,Small,41.8,5000,16
+LD-135,google ads,,68.9,12000,29
+LD-136,  Google Ads  ,,81.6,12000,21
+LD-137,  Google Ads  ,Medium,72.1,12000,30
+LD-138,  Google Ads  ,Medium,65.0,250000,50
+LD-139,linkedin,Small,56.2,,52
+LD-140,linkedin,,48.6,,18
+LD-141,Referral,Enterprise,77.5,80000,45
+LD-142,linkedin,Medium,78.7,,40
+LD-143,,Enterprise,41.8,25000,27
+LD-144,,Small,88.8,250000,47
+LD-145,Google Ads,Medium,73.6,12000,10
+LD-146,Referral,Medium,86.0,,51
+LD-147,google ads,,44.9,250000,9
+LD-148,LinkedIn,Small,44.5,,47
+LD-149,Google Ads,,62.8,5000,29
+LD-0,,Medium,78.4,12000,46
+LD-1,,Medium,92.4,,37
+LD-2,Referral,Medium,58.9,,14
+LD-3,LinkedIn,Enterprise,75.7,80000,41
+LD-4,  Google Ads  ,Enterprise,99.2,25000,16
+LD-5,LinkedIn,,55.7,25000,58
+LD-6,Referral,Small,42.0,250000,34
+LD-7,LinkedIn,Enterprise,36.8,250000,31
+LD-8,linkedin,Medium,75.7,,43
+LD-9,google ads,Enterprise,36.8,250000,13

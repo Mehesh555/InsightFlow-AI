@@ -1,0 +1,301 @@
+Order_Date,Category,Product,Region,Quantity,Unit_Price,Discount,Revenue,Profit
+2024-01-01,Electronics,Laptops,North America,13,25.0,0.05,308.75,64.97
+2024-01-02,Apparel,Polo Shirts,Asia Pacific,13,899.0,0.0,11687.0,3462.67
+2024-01-03,Office Supplies,Gel Pens,Latin America,5,350.0,0.2,1400.0,373.93
+2024-01-04,Furniture,Bookshelves,North America,6,25.0,0.0,150.0,28.41
+2024-01-05,Electronics,Monitors,Latin America,5,350.0,0.0,1750.0,609.78
+2024-01-06,Electronics,Monitors,Europe,11,49.99,0.0,549.89,180.0
+2024-01-07,Electronics,Headphones,North America,12,120.0,0.2,1152.0,335.46
+2024-01-08,Apparel,Polo Shirts,Asia Pacific,5,25.0,0.05,118.75,40.51
+2024-01-09,Furniture,Ergonomic Chairs,Europe,4,899.0,0.05,3416.2,1180.29
+2024-01-10,Office Supplies,Gel Pens,Asia Pacific,3,49.99,0.0,149.97,45.62
+2024-01-11,Electronics,Headphones,Europe,3,350.0,0.1,945.0,319.05
+2024-01-12,Apparel,Polo Shirts,North America,4,1250.0,0.0,5000.0,1506.71
+2024-01-13,Office Supplies,Gel Pens,Asia Pacific,9,49.99,0.15,382.42,113.52
+2024-01-14,Electronics,Monitors,Asia Pacific,2,25.0,0.0,50.0,14.04
+2024-01-15,Electronics,Laptops,Europe,9,350.0,0.0,3150.0,994.47
+2024-01-16,Electronics,Headphones,Asia Pacific,1,120.0,0.0,120.0,19.35
+2024-01-17,Electronics,Monitors,Europe,14,49.99,0.0,699.86,244.27
+2024-01-18,Furniture,Bookshelves,Europe,1,25.0,0.05,23.75,8.23
+2024-01-19,Furniture,Standing Desks,Europe,5,899.0,0.0,4495.0,573.58
+2024-01-20,Electronics,Monitors,Europe,6,1250.0,0.1,6750.0,2259.31
+2024-01-21,Furniture,Standing Desks,North America,6,350.0,0.0,2100.0,322.36
+2024-01-22,Electronics,Laptops,Europe,3,49.99,0.05,142.47,29.51
+2024-01-23,Electronics,Wireless Mice,Latin America,7,49.99,0.0,349.93,109.64
+2024-01-24,Electronics,Laptops,Asia Pacific,9,120.0,0.0,1080.0,174.74
+2024-01-25,Furniture,Standing Desks,Latin America,11,120.0,0.05,1254.0,417.17
+2024-01-26,Office Supplies,Binders,North America,12,899.0,0.0,10788.0,3628.6
+2024-01-27,Electronics,Monitors,Latin America,10,1250.0,0.0,12500.0,3149.27
+2024-01-28,Furniture,Ergonomic Chairs,Asia Pacific,8,899.0,0.15,6113.2,743.73
+2024-01-29,Furniture,Ergonomic Chairs,Latin America,6,25.0,0.15,127.5,24.82
+2024-01-30,Electronics,Laptops,North America,12,25.0,0.0,300.0,84.12
+2024-01-31,Furniture,Standing Desks,Europe,8,899.0,0.0,7192.0,2697.78
+2024-02-01,Electronics,Wireless Mice,Latin America,12,1250.0,0.05,14250.0,4050.87
+2024-02-02,Electronics,Laptops,North America,5,899.0,0.0,4495.0,843.03
+2024-02-03,Apparel,Tech Hoodies,North America,8,1250.0,0.0,10000.0,2848.41
+2024-02-04,Apparel,Polo Shirts,Asia Pacific,10,1250.0,0.0,12500.0,3254.95
+2024-02-05,Office Supplies,Gel Pens,Asia Pacific,12,350.0,0.1,3780.0,1220.03
+2024-02-06,Electronics,Wireless Mice,Latin America,4,1250.0,0.05,4750.0,702.12
+2024-02-07,Electronics,Headphones,Europe,10,120.0,0.0,1200.0,381.44
+2024-02-08,Office Supplies,Laser Paper,North America,8,1250.0,0.0,10000.0,2607.29
+2024-02-09,Furniture,Ergonomic Chairs,Latin America,10,1250.0,0.0,12500.0,4629.72
+2024-02-10,Electronics,Laptops,North America,12,1250.0,0.05,14250.0,2976.64
+2024-02-11,Furniture,Ergonomic Chairs,North America,2,25.0,0.0,50.0,14.22
+2024-02-12,Electronics,Headphones,Europe,12,120.0,0.0,1440.0,521.75
+2024-02-13,Apparel,Tech Hoodies,Europe,12,120.0,0.1,1296.0,190.06
+2024-02-14,Electronics,Monitors,Latin America,5,899.0,0.0,4495.0,1634.74
+2024-02-15,Office Supplies,Binders,Europe,9,350.0,0.05,2992.5,894.31
+2024-02-16,Electronics,Laptops,Europe,4,1250.0,0.0,5000.0,688.19
+2024-02-17,Furniture,Standing Desks,Latin America,11,49.99,0.0,549.89,109.02
+2024-02-18,Furniture,Ergonomic Chairs,Europe,6,350.0,0.0,2100.0,638.66
+2024-02-19,Electronics,Monitors,Asia Pacific,1,350.0,0.1,315.0,43.32
+2024-02-20,Apparel,Tech Hoodies,North America,9,120.0,0.15,918.0,249.11
+2024-02-21,Office Supplies,Gel Pens,North America,1,350.0,0.1,315.0,66.13
+2024-02-22,Apparel,Polo Shirts,North America,5,1250.0,0.0,6250.0,1758.99
+2024-02-23,Apparel,Tech Hoodies,North America,4,1250.0,0.05,4750.0,626.49
+2024-02-24,Furniture,Ergonomic Chairs,Latin America,13,25.0,0.0,325.0,112.64
+2024-02-25,Apparel,Polo Shirts,North America,12,1250.0,0.0,15000.0,5596.61
+2024-02-26,Electronics,Laptops,North America,13,1250.0,0.15,13812.5,5136.98
+2024-02-27,Electronics,Laptops,North America,13,120.0,0.0,1560.0,491.26
+2024-02-28,Electronics,Wireless Mice,North America,14,1250.0,0.0,17500.0,2691.89
+2024-02-29,Electronics,Headphones,Asia Pacific,3,25.0,0.0,75.0,23.79
+2024-03-01,Electronics,Laptops,North America,13,49.99,0.0,649.87,82.14
+2024-03-02,Electronics,Monitors,Asia Pacific,6,120.0,0.0,720.0,90.54
+2024-03-03,Office Supplies,Laser Paper,Latin America,2,49.99,0.05,94.98,19.39
+2024-03-04,Electronics,Wireless Mice,Europe,3,120.0,0.0,360.0,88.94
+2024-03-05,Electronics,Wireless Mice,North America,5,899.0,0.15,3820.75,1223.81
+2024-03-06,Furniture,Standing Desks,Europe,9,350.0,0.1,2835.0,843.86
+2024-03-07,Electronics,Headphones,Europe,2,899.0,0.0,1798.0,424.21
+2024-03-08,Office Supplies,Laser Paper,Latin America,10,1250.0,0.0,12500.0,2389.29
+2024-03-09,Electronics,Headphones,Europe,8,49.99,0.0,399.92,151.67
+2024-03-10,Apparel,Polo Shirts,Asia Pacific,14,1250.0,0.05,16625.0,3837.17
+2024-03-11,Office Supplies,Gel Pens,Europe,2,350.0,0.0,700.0,166.15
+2024-03-12,Electronics,Wireless Mice,Europe,11,120.0,0.05,1254.0,203.83
+2024-03-13,Electronics,Headphones,Europe,13,350.0,0.0,4550.0,1486.26
+2024-03-14,Office Supplies,Laser Paper,North America,5,25.0,0.05,118.75,35.67
+2024-03-15,Office Supplies,Binders,North America,7,350.0,0.0,2450.0,434.63
+2024-03-16,Office Supplies,Laser Paper,Asia Pacific,8,25.0,0.0,200.0,28.28
+2024-03-17,Office Supplies,Gel Pens,Asia Pacific,1,350.0,0.15,297.5,88.34
+2024-03-18,Electronics,Wireless Mice,North America,6,25.0,0.1,135.0,39.17
+2024-03-19,Electronics,Laptops,Asia Pacific,1,49.99,0.0,49.99,9.55
+2024-03-20,Electronics,Monitors,North America,2,1250.0,0.15,2125.0,780.35
+2024-03-21,Apparel,Polo Shirts,Latin America,1,1250.0,0.0,1250.0,199.09
+2024-03-22,Furniture,Standing Desks,Europe,11,899.0,0.15,8405.65,1953.53
+2024-03-23,Electronics,Wireless Mice,Europe,5,1250.0,0.1,5625.0,2055.04
+2024-03-24,Electronics,Laptops,Asia Pacific,10,120.0,0.0,1200.0,274.95
+2024-03-25,Electronics,Headphones,North America,9,350.0,0.0,3150.0,900.95
+2024-03-26,Electronics,Wireless Mice,North America,6,899.0,0.0,5394.0,1204.88
+2024-03-27,Office Supplies,Binders,Asia Pacific,11,120.0,0.05,1254.0,239.89
+2024-03-28,Furniture,Standing Desks,North America,11,120.0,0.05,1254.0,471.3
+2024-03-29,Apparel,Polo Shirts,Latin America,1,25.0,0.0,25.0,5.66
+2024-03-30,Furniture,Bookshelves,Europe,13,1250.0,0.0,16250.0,5727.57
+2024-03-31,Electronics,Wireless Mice,Asia Pacific,1,49.99,0.1,44.99,8.09
+2024-04-01,Office Supplies,Laser Paper,Asia Pacific,2,49.99,0.2,79.98,14.03
+2024-04-02,Office Supplies,Laser Paper,North America,9,899.0,0.05,7686.45,984.59
+2024-04-03,Furniture,Ergonomic Chairs,Asia Pacific,3,49.99,0.0,149.97,43.41
+2024-04-04,Office Supplies,Binders,Latin America,1,350.0,0.0,350.0,75.54
+2024-04-05,Furniture,Standing Desks,North America,5,49.99,0.0,249.95,86.17
+2024-04-06,Furniture,Ergonomic Chairs,North America,7,899.0,0.15,5349.05,1300.0
+2024-04-07,Furniture,Bookshelves,North America,6,49.99,0.0,299.94,111.5
+2024-04-08,Electronics,Headphones,North America,12,350.0,0.05,3990.0,671.26
+2024-04-09,Electronics,Headphones,Latin America,1,25.0,0.0,25.0,8.65
+2024-04-10,Electronics,Headphones,North America,5,899.0,0.05,4270.25,1374.66
+2024-04-11,Furniture,Standing Desks,Asia Pacific,5,25.0,0.05,118.75,38.05
+2024-04-12,Electronics,Monitors,Latin America,6,25.0,0.1,135.0,45.85
+2024-04-13,Furniture,Ergonomic Chairs,Europe,3,25.0,0.0,75.0,23.84
+2024-04-14,Apparel,Tech Hoodies,Europe,5,120.0,0.0,600.0,169.69
+2024-04-15,Electronics,Laptops,Asia Pacific,7,1250.0,0.0,8750.0,1348.58
+2024-04-16,Furniture,Bookshelves,Asia Pacific,5,120.0,0.15,510.0,65.51
+2024-04-17,Office Supplies,Binders,Latin America,5,1250.0,0.15,5312.5,1909.42
+2024-04-18,Electronics,Laptops,Europe,5,25.0,0.05,118.75,33.29
+2024-04-19,Electronics,Headphones,Europe,10,899.0,0.05,8540.5,2793.59
+2024-04-20,Electronics,Monitors,Europe,10,1250.0,0.05,11875.0,2911.7
+2024-04-21,Electronics,Laptops,Europe,3,350.0,0.0,1050.0,158.03
+2024-04-22,Apparel,Tech Hoodies,Europe,1,350.0,0.15,297.5,45.38
+2024-04-23,Office Supplies,Gel Pens,North America,5,49.99,0.0,249.95,74.55
+2024-04-24,Furniture,Bookshelves,Asia Pacific,14,1250.0,0.0,17500.0,4057.89
+2024-04-25,Apparel,Polo Shirts,North America,9,899.0,0.05,7686.45,1323.12
+2024-04-26,Office Supplies,Laser Paper,Europe,14,120.0,0.0,1680.0,416.33
+2024-04-27,Electronics,Laptops,Latin America,1,25.0,0.0,25.0,3.42
+2024-04-28,Apparel,Polo Shirts,Latin America,3,49.99,0.1,134.97,36.62
+2024-04-29,Furniture,Bookshelves,Europe,13,350.0,0.0,4550.0,864.22
+2024-04-30,Office Supplies,Gel Pens,Europe,13,120.0,0.05,1482.0,485.16
+2024-05-01,Apparel,Polo Shirts,Latin America,4,120.0,0.0,480.0,96.33
+2024-05-02,Electronics,Laptops,North America,14,25.0,0.0,350.0,83.43
+2024-05-03,Electronics,Monitors,North America,1,1250.0,0.0,1250.0,153.78
+2024-05-04,Electronics,Wireless Mice,Europe,1,350.0,0.0,350.0,48.59
+2024-05-05,Furniture,Bookshelves,North America,8,899.0,0.1,6472.8,1437.27
+2024-05-06,Office Supplies,Binders,Latin America,2,120.0,0.0,240.0,58.75
+2024-05-07,Apparel,Tech Hoodies,North America,12,25.0,0.05,285.0,78.66
+2024-05-08,Electronics,Wireless Mice,Europe,8,899.0,0.0,7192.0,1408.43
+2024-05-09,Furniture,Ergonomic Chairs,Latin America,7,1250.0,0.05,8312.5,2499.53
+2024-05-10,Furniture,Standing Desks,North America,10,350.0,0.15,2975.0,1022.3
+2024-05-11,Electronics,Wireless Mice,Asia Pacific,10,1250.0,0.1,11250.0,3631.06
+2024-05-12,Electronics,Wireless Mice,Latin America,2,120.0,0.0,240.0,31.27
+2024-05-13,Electronics,Wireless Mice,Latin America,6,899.0,0.0,5394.0,1321.16
+2024-05-14,Apparel,Polo Shirts,Asia Pacific,6,899.0,0.0,5394.0,794.44
+2024-05-15,Electronics,Monitors,Asia Pacific,3,899.0,0.05,2562.15,468.7
+2024-05-16,Furniture,Ergonomic Chairs,Latin America,11,120.0,0.0,1320.0,497.02
+2024-05-17,Office Supplies,Binders,Asia Pacific,2,120.0,0.0,240.0,37.69
+2024-05-18,Electronics,Headphones,Europe,12,1250.0,0.05,14250.0,3558.38
+2024-05-19,Apparel,Polo Shirts,Europe,1,49.99,0.0,49.99,14.03
+2024-05-20,Apparel,Tech Hoodies,Europe,6,1250.0,0.1,6750.0,2042.83
+2024-05-21,Electronics,Wireless Mice,Latin America,12,350.0,0.0,4200.0,1115.14
+2024-05-22,Furniture,Ergonomic Chairs,Asia Pacific,5,25.0,0.0,125.0,15.32
+2024-05-23,Electronics,Monitors,Asia Pacific,14,899.0,0.1,11327.4,2320.76
+2024-05-24,Electronics,Laptops,North America,14,49.99,0.0,699.86,178.19
+2024-05-25,Electronics,Headphones,North America,11,25.0,0.05,261.25,37.32
+2024-05-26,Furniture,Ergonomic Chairs,Asia Pacific,9,49.99,0.0,449.91,95.0
+2024-05-27,Furniture,Ergonomic Chairs,Asia Pacific,1,1250.0,0.0,1250.0,160.79
+2024-05-28,Electronics,Laptops,Asia Pacific,7,120.0,0.1,756.0,106.17
+2024-05-29,Electronics,Laptops,Latin America,5,899.0,0.1,4045.5,902.96
+2024-05-30,Apparel,Polo Shirts,Asia Pacific,5,1250.0,0.05,5937.5,917.38
+2024-05-31,Electronics,Wireless Mice,North America,14,25.0,0.0,350.0,93.65
+2024-06-01,Electronics,Laptops,Latin America,2,25.0,0.05,47.5,14.21
+2024-06-02,Furniture,Ergonomic Chairs,Asia Pacific,11,25.0,0.0,275.0,90.24
+2024-06-03,Apparel,Polo Shirts,North America,3,25.0,0.0,75.0,12.9
+2024-06-04,Electronics,Headphones,Latin America,7,25.0,0.15,148.75,24.33
+2024-06-05,Office Supplies,Binders,Asia Pacific,6,49.99,0.0,299.94,44.15
+2024-06-06,Office Supplies,Laser Paper,Asia Pacific,12,1250.0,0.2,12000.0,3425.66
+2024-06-07,Electronics,Monitors,Asia Pacific,2,899.0,0.0,1798.0,546.02
+2024-06-08,Office Supplies,Gel Pens,Latin America,6,120.0,0.0,720.0,92.31
+2024-06-09,Electronics,Laptops,North America,2,120.0,0.05,228.0,82.86
+2024-06-10,Furniture,Bookshelves,North America,2,1250.0,0.15,2125.0,283.71
+2024-06-11,Furniture,Bookshelves,Europe,2,1250.0,0.1,2250.0,586.66
+2024-06-12,Furniture,Standing Desks,Asia Pacific,14,120.0,0.1,1512.0,460.19
+2024-06-13,Electronics,Headphones,Europe,11,120.0,0.05,1254.0,434.45
+2024-06-14,Office Supplies,Laser Paper,Europe,3,49.99,0.05,142.47,43.55
+2024-06-15,Electronics,Headphones,North America,2,350.0,0.1,630.0,206.92
+2024-06-16,Electronics,Laptops,Latin America,4,899.0,0.0,3596.0,748.89
+2024-06-17,Electronics,Monitors,Latin America,9,25.0,0.0,225.0,74.67
+2024-06-18,Furniture,Ergonomic Chairs,North America,6,350.0,0.0,2100.0,295.74
+2024-06-19,Office Supplies,Binders,Latin America,1,1250.0,0.2,1000.0,352.65
+2024-06-20,Electronics,Laptops,Europe,8,120.0,0.15,816.0,214.1
+2024-06-21,Furniture,Bookshelves,Asia Pacific,12,350.0,0.0,4200.0,1396.49
+2024-06-22,Electronics,Laptops,North America,14,899.0,0.1,11327.4,2691.42
+2024-06-23,Furniture,Standing Desks,Asia Pacific,7,1250.0,0.15,7437.5,2137.02
+2024-06-24,Electronics,Laptops,Latin America,10,25.0,0.0,250.0,64.22
+2024-06-25,Office Supplies,Laser Paper,Asia Pacific,3,25.0,0.05,71.25,22.1
+2024-06-26,Electronics,Wireless Mice,Latin America,1,899.0,0.15,764.15,107.92
+2024-06-27,Apparel,Polo Shirts,Latin America,5,899.0,0.0,4495.0,609.93
+2024-06-28,Electronics,Headphones,Europe,13,120.0,0.05,1482.0,273.05
+2024-06-29,Electronics,Laptops,Latin America,4,25.0,0.0,100.0,16.15
+2024-06-30,Electronics,Wireless Mice,Europe,10,1250.0,0.15,10625.0,3683.3
+2024-07-01,Apparel,Tech Hoodies,Europe,8,350.0,0.2,2240.0,396.47
+2024-07-02,Apparel,Tech Hoodies,Europe,1,1250.0,0.15,1062.5,397.08
+2024-07-03,Electronics,Monitors,North America,10,49.99,0.0,499.9,103.78
+2024-07-04,Office Supplies,Laser Paper,North America,1,49.99,0.15,42.49,7.11
+2024-07-05,Office Supplies,Laser Paper,Latin America,12,899.0,0.1,9709.2,3158.61
+2024-07-06,Furniture,Ergonomic Chairs,Europe,4,120.0,0.0,480.0,139.81
+2024-07-07,Furniture,Bookshelves,North America,8,49.99,0.1,359.93,89.81
+2024-07-08,Electronics,Headphones,Europe,5,25.0,0.0,125.0,33.05
+2024-07-09,Electronics,Laptops,Asia Pacific,2,1250.0,0.05,2375.0,729.11
+2024-07-10,Apparel,Tech Hoodies,Asia Pacific,6,1250.0,0.0,7500.0,1345.49
+2024-07-11,Apparel,Polo Shirts,Asia Pacific,5,899.0,0.0,4495.0,1703.82
+2024-07-12,Furniture,Standing Desks,Latin America,2,350.0,0.0,700.0,261.41
+2024-07-13,Electronics,Monitors,Europe,13,899.0,0.05,11102.65,3209.61
+2024-07-14,Electronics,Headphones,Asia Pacific,14,350.0,0.0,4900.0,842.22
+2024-07-15,Office Supplies,Binders,North America,11,899.0,0.1,8900.1,2642.08
+2024-07-16,Apparel,Polo Shirts,Asia Pacific,11,899.0,0.0,9889.0,1372.31
+2024-07-17,Apparel,Tech Hoodies,Asia Pacific,11,899.0,0.0,9889.0,1265.49
+2024-07-18,Office Supplies,Laser Paper,Asia Pacific,3,350.0,0.05,997.5,186.53
+2024-07-19,Furniture,Ergonomic Chairs,Latin America,9,350.0,0.1,2835.0,681.2
+2024-07-20,Electronics,Monitors,North America,7,899.0,0.0,6293.0,2175.81
+2024-07-21,Electronics,Headphones,Europe,7,49.99,0.05,332.43,102.74
+2024-07-22,Apparel,Tech Hoodies,North America,11,120.0,0.15,1122.0,351.3
+2024-07-23,Furniture,Bookshelves,Europe,6,120.0,0.05,684.0,157.75
+2024-07-24,Electronics,Laptops,Latin America,8,120.0,0.0,960.0,201.55
+2024-07-25,Electronics,Headphones,Latin America,4,350.0,0.0,1400.0,303.06
+2024-07-26,Office Supplies,Laser Paper,Latin America,8,350.0,0.15,2380.0,896.76
+2024-07-27,Electronics,Monitors,Latin America,4,49.99,0.0,199.96,26.08
+2024-07-28,Electronics,Headphones,Europe,8,120.0,0.15,816.0,281.87
+2024-07-29,Furniture,Ergonomic Chairs,Asia Pacific,9,120.0,0.05,1026.0,277.49
+2024-07-30,Office Supplies,Binders,Europe,3,899.0,0.15,2292.45,536.53
+2024-07-31,Office Supplies,Laser Paper,North America,3,350.0,0.1,945.0,291.6
+2024-08-01,Electronics,Laptops,Latin America,11,120.0,0.2,1056.0,260.34
+2024-08-02,Office Supplies,Gel Pens,Latin America,13,1250.0,0.0,16250.0,5640.21
+2024-08-03,Electronics,Wireless Mice,North America,2,49.99,0.1,89.98,31.87
+2024-08-04,Electronics,Monitors,Europe,13,1250.0,0.0,16250.0,3731.77
+2024-08-05,Office Supplies,Gel Pens,Asia Pacific,10,1250.0,0.0,12500.0,2399.69
+2024-08-06,Furniture,Bookshelves,Asia Pacific,3,49.99,0.05,142.47,39.04
+2024-08-07,Office Supplies,Gel Pens,North America,3,1250.0,0.15,3187.5,1138.62
+2024-08-08,Office Supplies,Laser Paper,Asia Pacific,5,120.0,0.2,480.0,83.89
+2024-08-09,Furniture,Bookshelves,Europe,5,350.0,0.1,1575.0,444.1
+2024-08-10,Electronics,Monitors,Europe,2,49.99,0.0,99.98,28.41
+2024-08-11,Electronics,Laptops,North America,12,899.0,0.0,10788.0,3350.85
+2024-08-12,Electronics,Monitors,Europe,10,1250.0,0.1,11250.0,1734.84
+2024-08-13,Electronics,Monitors,Latin America,13,49.99,0.0,649.87,198.93
+2024-08-14,Apparel,Polo Shirts,North America,6,25.0,0.0,150.0,53.45
+2024-08-15,Electronics,Monitors,Europe,5,25.0,0.0,125.0,20.84
+2024-08-16,Apparel,Polo Shirts,North America,6,350.0,0.0,2100.0,381.7
+2024-08-17,Furniture,Ergonomic Chairs,Asia Pacific,1,120.0,0.0,120.0,44.71
+2024-08-18,Office Supplies,Gel Pens,Europe,5,350.0,0.0,1750.0,292.34
+2024-08-19,Furniture,Standing Desks,Latin America,9,350.0,0.0,3150.0,1077.74
+2024-08-20,Furniture,Ergonomic Chairs,Europe,12,350.0,0.0,4200.0,1041.57
+2024-08-21,Furniture,Ergonomic Chairs,North America,10,350.0,0.2,2800.0,515.98
+2024-08-22,Electronics,Wireless Mice,North America,14,899.0,0.0,12586.0,4359.73
+2024-08-23,Office Supplies,Binders,Europe,2,899.0,0.0,1798.0,423.93
+2024-08-24,Electronics,Wireless Mice,Latin America,1,49.99,0.05,47.49,12.06
+2024-08-25,Electronics,Laptops,Latin America,14,25.0,0.0,350.0,74.69
+2024-08-26,Furniture,Standing Desks,Latin America,10,350.0,0.15,2975.0,815.65
+2024-08-27,Electronics,Laptops,North America,13,49.99,0.1,584.88,95.05
+2024-08-28,Apparel,Polo Shirts,Europe,11,25.0,0.0,275.0,60.96
+2024-08-29,Apparel,Tech Hoodies,Asia Pacific,9,1250.0,0.0,11250.0,4185.53
+2024-08-30,Apparel,Polo Shirts,North America,10,120.0,0.15,1020.0,190.86
+2024-08-31,Electronics,Wireless Mice,Latin America,9,899.0,0.15,6877.35,1999.6
+2024-09-01,Electronics,Laptops,Europe,9,1250.0,0.0,11250.0,2301.18
+2024-09-02,Apparel,Tech Hoodies,Latin America,6,25.0,0.05,142.5,45.76
+2024-09-03,Furniture,Ergonomic Chairs,Asia Pacific,8,1250.0,0.0,10000.0,1540.27
+2024-09-04,Apparel,Polo Shirts,Latin America,14,120.0,0.2,1344.0,500.17
+2024-09-05,Apparel,Tech Hoodies,Latin America,11,25.0,0.0,275.0,65.45
+2024-09-06,Apparel,Polo Shirts,Asia Pacific,13,1250.0,0.15,13812.5,2505.22
+2024-09-07,Electronics,Headphones,Europe,1,899.0,0.05,854.05,118.81
+2024-09-08,Electronics,Laptops,North America,10,899.0,0.05,8540.5,1401.81
+2024-09-09,Apparel,Tech Hoodies,Europe,4,49.99,0.05,189.96,48.47
+2024-09-10,Electronics,Wireless Mice,Asia Pacific,1,1250.0,0.0,1250.0,259.53
+2024-09-11,Electronics,Headphones,Latin America,8,350.0,0.0,2800.0,939.43
+2024-09-12,Furniture,Ergonomic Chairs,Europe,1,1250.0,0.0,1250.0,290.04
+2024-09-13,Apparel,Tech Hoodies,North America,3,25.0,0.0,75.0,13.85
+2024-09-14,Office Supplies,Binders,Asia Pacific,13,25.0,0.1,292.5,82.03
+2024-09-15,Furniture,Ergonomic Chairs,Europe,4,1250.0,0.0,5000.0,1518.81
+2024-09-16,Electronics,Laptops,North America,8,120.0,0.0,960.0,156.89
+2024-09-17,Furniture,Standing Desks,Asia Pacific,6,899.0,0.2,4315.2,705.88
+2024-09-18,Apparel,Polo Shirts,North America,14,25.0,0.15,297.5,38.54
+2024-09-19,Electronics,Monitors,Asia Pacific,10,899.0,0.15,7641.5,2380.06
+2024-09-20,Furniture,Bookshelves,Latin America,12,25.0,0.2,240.0,70.22
+2024-09-21,Apparel,Tech Hoodies,Europe,7,49.99,0.0,349.93,85.17
+2024-09-22,Office Supplies,Gel Pens,North America,14,350.0,0.0,4900.0,1663.47
+2024-09-23,Office Supplies,Binders,Asia Pacific,8,25.0,0.1,180.0,59.31
+2024-09-24,Office Supplies,Binders,North America,2,899.0,0.05,1708.1,464.93
+2024-09-25,Electronics,Wireless Mice,North America,13,49.99,0.0,649.87,224.69
+2024-09-26,Electronics,Wireless Mice,Europe,10,25.0,0.1,225.0,39.04
+2024-09-27,Office Supplies,Binders,Latin America,14,120.0,0.0,1680.0,250.49
+2024-09-28,Office Supplies,Binders,North America,11,350.0,0.0,3850.0,732.02
+2024-09-29,Apparel,Polo Shirts,Asia Pacific,8,25.0,0.05,190.0,25.62
+2024-09-30,Apparel,Tech Hoodies,Asia Pacific,3,49.99,0.05,142.47,36.77
+2024-10-01,Furniture,Ergonomic Chairs,Latin America,7,120.0,0.05,798.0,290.09
+2024-10-02,Furniture,Ergonomic Chairs,Asia Pacific,3,1250.0,0.0,3750.0,488.36
+2024-10-03,Office Supplies,Gel Pens,Latin America,7,49.99,0.15,297.44,45.14
+2024-10-04,Furniture,Standing Desks,Asia Pacific,14,49.99,0.0,699.86,166.27
+2024-10-05,Office Supplies,Gel Pens,Europe,11,120.0,0.0,1320.0,478.91
+2024-10-06,Office Supplies,Laser Paper,North America,12,49.99,0.15,509.9,103.1
+2024-10-07,Apparel,Tech Hoodies,Europe,13,120.0,0.2,1248.0,314.35
+2024-10-08,Electronics,Laptops,North America,2,25.0,0.15,42.5,5.56
+2024-10-09,Electronics,Monitors,North America,10,120.0,0.1,1080.0,171.25
+2024-10-10,Electronics,Laptops,North America,6,120.0,0.05,684.0,257.54
+2024-10-11,Furniture,Bookshelves,Europe,3,350.0,0.05,997.5,370.0
+2024-10-12,Electronics,Laptops,North America,3,120.0,0.0,360.0,43.66
+2024-10-13,Furniture,Standing Desks,Europe,9,120.0,0.0,1080.0,396.87
+2024-10-14,Furniture,Ergonomic Chairs,Latin America,7,1250.0,0.0,8750.0,2504.0
+2024-10-15,Electronics,Monitors,Asia Pacific,5,25.0,0.0,125.0,43.21
+2024-10-16,Furniture,Ergonomic Chairs,Asia Pacific,12,350.0,0.1,3780.0,900.52
+2024-10-17,Electronics,Laptops,North America,10,1250.0,0.0,12500.0,3175.69
+2024-10-18,Electronics,Headphones,Europe,7,899.0,0.0,6293.0,1555.0
+2024-10-19,Office Supplies,Laser Paper,Asia Pacific,9,25.0,0.0,225.0,66.01
+2024-10-20,Electronics,Wireless Mice,Europe,1,25.0,0.05,23.75,3.71
+2024-10-21,Electronics,Laptops,Europe,7,899.0,0.0,6293.0,804.2
+2024-10-22,Furniture,Standing Desks,North America,6,120.0,0.15,612.0,122.44
+2024-10-23,Office Supplies,Gel Pens,Asia Pacific,10,1250.0,0.0,12500.0,3790.21
+2024-10-24,Electronics,Headphones,North America,14,49.99,0.0,699.86,120.71
+2024-10-25,Furniture,Ergonomic Chairs,North America,12,350.0,0.05,3990.0,1177.42
+2024-10-26,Electronics,Headphones,Asia Pacific,9,49.99,0.1,404.92,150.7
